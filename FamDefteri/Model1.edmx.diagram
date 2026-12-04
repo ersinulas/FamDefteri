@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="6bfad9ae3dc547e8b954e05afbac45b0" Name="Diagram1">
+        <EntityTypeShape EntityType="FamDefteriDBModel.AlisDetaylari" Width="1.5" PointX="13.5" PointY="44.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="FamDefteriDBModel.Alislar" Width="1.5" PointX="6" PointY="37.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="FamDefteriDBModel.BankaHareketleri" Width="1.5" PointX="18.5" PointY="42.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="FamDefteriDBModel.BankaHesaplari" Width="1.5" PointX="3" PointY="35.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="FamDefteriDBModel.Birimler" Width="1.5" PointX="9" PointY="54.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="FamDefteriDBModel.CariHareketleri" Width="1.5" PointX="13.5" PointY="38.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="FamDefteriDBModel.Cariler" Width="1.5" PointX="9" PointY="34.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="FamDefteriDBModel.CariTurleri" Width="1.5" PointX="6.75" PointY="33.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="FamDefteriDBModel.Depolar" Width="1.5" PointX="3" PointY="48" IsExpanded="true" />
+        <EntityTypeShape EntityType="FamDefteriDBModel.DepoStoklari" Width="1.5" PointX="5.25" PointY="49.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="FamDefteriDBModel.Firmalar" Width="1.5" PointX="0.75" PointY="36.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="FamDefteriDBModel.Gelirler" Width="1.5" PointX="5.25" PointY="43.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="FamDefteriDBModel.Giderler" Width="1.5" PointX="8.25" PointY="42.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="FamDefteriDBModel.KasaHareketleri" Width="1.5" PointX="19.5" PointY="47.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="FamDefteriDBModel.Kasalar" Width="1.5" PointX="3" PointY="52.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="FamDefteriDBModel.Kategoriler" Width="1.5" PointX="3" PointY="57.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="FamDefteriDBModel.Kullanicilar" Width="1.5" PointX="3" PointY="40.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="FamDefteriDBModel.Markalar" Width="1.5" PointX="3" PointY="60.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="FamDefteriDBModel.Odemeler" Width="1.5" PointX="16.25" PointY="40.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="FamDefteriDBModel.Roller" Width="1.5" PointX="0.75" PointY="43.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="FamDefteriDBModel.SatisDetaylari" Width="1.5" PointX="16.5" PointY="47.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="FamDefteriDBModel.Satislar" Width="1.5" PointX="11.25" PointY="38" IsExpanded="true" />
+        <EntityTypeShape EntityType="FamDefteriDBModel.StokHareketleri" Width="1.5" PointX="21.75" PointY="46" IsExpanded="true" />
+        <EntityTypeShape EntityType="FamDefteriDBModel.Tahsilatlar" Width="1.5" PointX="8.25" PointY="48.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="FamDefteriDBModel.Urunler" Width="1.5" PointX="11.375" PointY="49.75" IsExpanded="true" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__AlisDetay__AlisI__0C85DE4D" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__AlisDetay__DepoI__0E6E26BF" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__AlisDetay__UrunI__0D7A0286" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__StokHarek__AlisD__19DFD96B" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__Alislar__CariID__01142BA1" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__Alislar__FirmaID__00200768" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__Alislar__Kullani__02084FDA" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__CariHarek__AlisI__756D6ECB" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__Odemeler__AlisID__531856C7" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__BankaHare__Banka__671F4F74" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__BankaHare__Gelir__6AEFE058" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__BankaHare__Gider__6BE40491" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__BankaHare__Kulla__681373AD" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__BankaHare__Odeme__69FBBC1F" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__BankaHare__Tahsi__690797E6" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__BankaHesa__Firma__282DF8C2" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__Gelirler__BankaH__31B762FC" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__Giderler__BankaH__3C34F16F" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__Odemeler__BankaH__55009F39" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__Tahsilatl__Banka__489AC854" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__Urunler__BirimID__5535A963" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__CariHarek__CariI__72910220" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__CariHarek__Kulla__73852659" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__CariHarek__Odeme__7755B73D" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__CariHarek__Satis__74794A92" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__CariHarek__Tahsi__76619304" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__Cariler__CariTur__37A5467C" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__Cariler__FirmaID__36B12243" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__Gelirler__CariID__2FCF1A8A" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__Giderler__CariID__3A4CA8FD" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__Odemeler__CariID__51300E55" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__Satislar__CariID__693CA210" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__Tahsilatl__CariI__44CA3770" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__Depolar__FirmaID__4D94879B" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__DepoStokl__DepoI__60A75C0F" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__SatisDeta__DepoI__76969D2E" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__StokHarek__DepoI__17036CC0" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__DepoStokl__UrunI__619B8048" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__Gelirler__FirmaI__2DE6D218" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__Giderler__FirmaI__3864608B" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__Kasalar__FirmaID__22751F6C" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__Kategoril__Firma__403A8C7D" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__Kullanici__Firma__2D27B809" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__Markalar__FirmaI__44FF419A" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__Odemeler__FirmaI__503BEA1C" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__Satislar__FirmaI__68487DD7" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__Tahsilatl__Firma__43D61337" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__Urunler__FirmaID__52593CB8" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__Gelirler__KasaID__30C33EC3" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__Gelirler__Kullan__2EDAF651" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__KasaHarek__Gelir__5F7E2DAC" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__Giderler__KasaID__3B40CD36" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__Giderler__Kullan__395884C4" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__KasaHarek__Gider__607251E5" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__KasaHarek__KasaI__5BAD9CC8" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__KasaHarek__Kulla__5CA1C101" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__KasaHarek__Odeme__5E8A0973" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__KasaHarek__Tahsi__5D95E53A" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__Odemeler__KasaID__540C7B00" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__Tahsilatl__KasaI__47A6A41B" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__Urunler__Kategor__534D60F1" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__Kullanici__RolID__2E1BDC42" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__Odemeler__Kullan__5224328E" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__Satislar__Kullan__6A30C649" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__StokHarek__Kulla__17F790F9" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__Tahsilatl__Kulla__45BE5BA9" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__Urunler__MarkaID__5441852A" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__SatisDeta__Satis__74AE54BC" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__SatisDeta__UrunI__75A278F5" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__StokHarek__Satis__18EBB532" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__Tahsilatl__Satis__46B27FE2" ManuallyRouted="false" />
+        <AssociationConnector Association="FamDefteriDBModel.FK__StokHarek__UrunI__160F4887" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
