@@ -30,17 +30,17 @@
         {
             this.pnlSol = new AntdUI.In.Panel();
             this.pnlSag = new AntdUI.In.Panel();
+            this.lblGuvenlik = new AntdUI.Label();
+            this.btnGiris = new AntdUI.Button();
+            this.btnUnut = new AntdUI.Button();
+            this.chkBenihatirla = new AntdUI.Checkbox();
+            this.txtsifre = new AntdUI.Input();
+            this.lblSifre = new AntdUI.Label();
+            this.txtUser = new AntdUI.Input();
+            this.lblUser = new AntdUI.Label();
+            this.lblaciklama = new AntdUI.Label();
             this.lblHosgeldiniz = new AntdUI.Label();
             this.pageHeader1 = new AntdUI.PageHeader();
-            this.lblaciklama = new AntdUI.Label();
-            this.lblUser = new AntdUI.Label();
-            this.txtUser = new AntdUI.Input();
-            this.lblSifre = new AntdUI.Label();
-            this.txtsifre = new AntdUI.Input();
-            this.chkBenihatirla = new AntdUI.Checkbox();
-            this.btnUnut = new AntdUI.Button();
-            this.btnGiris = new AntdUI.Button();
-            this.lblGuvenlik = new AntdUI.Label();
             this.pnlSag.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -73,6 +73,112 @@
             this.pnlSag.TabIndex = 1;
             this.pnlSag.Text = "panel2";
             // 
+            // lblGuvenlik
+            // 
+            this.lblGuvenlik.BackColor = System.Drawing.Color.Transparent;
+            this.lblGuvenlik.ForeColor = System.Drawing.Color.Black;
+            this.lblGuvenlik.Location = new System.Drawing.Point(100, 445);
+            this.lblGuvenlik.Name = "lblGuvenlik";
+            this.lblGuvenlik.PrefixSvg = "SafetyCertificateOutlined";
+            this.lblGuvenlik.Size = new System.Drawing.Size(350, 35);
+            this.lblGuvenlik.TabIndex = 5;
+            this.lblGuvenlik.Text = "Güvenli oturum açma";
+            this.lblGuvenlik.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // btnGiris
+            // 
+            this.btnGiris.BackActive = System.Drawing.Color.Black;
+            this.btnGiris.BackHover = System.Drawing.Color.Black;
+            this.btnGiris.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnGiris.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold);
+            this.btnGiris.IconSvg = "ArrowRightOutlined";
+            this.btnGiris.Location = new System.Drawing.Point(100, 383);
+            this.btnGiris.Name = "btnGiris";
+            this.btnGiris.Radius = 8;
+            this.btnGiris.Size = new System.Drawing.Size(350, 48);
+            this.btnGiris.TabIndex = 4;
+            this.btnGiris.Text = "Giriş Yap";
+            this.btnGiris.Type = AntdUI.TTypeMini.Primary;
+            this.btnGiris.Click += new System.EventHandler(this.btnGiris_Click);
+            // 
+            // btnUnut
+            // 
+            this.btnUnut.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnUnut.ForeColor = System.Drawing.Color.Black;
+            this.btnUnut.Ghost = true;
+            this.btnUnut.Location = new System.Drawing.Point(280, 337);
+            this.btnUnut.Name = "btnUnut";
+            this.btnUnut.Radius = 0;
+            this.btnUnut.Size = new System.Drawing.Size(170, 30);
+            this.btnUnut.TabIndex = 3;
+            this.btnUnut.Text = "Şifremi unuttum";
+            // 
+            // chkBenihatirla
+            // 
+            this.chkBenihatirla.BackColor = System.Drawing.Color.Transparent;
+            this.chkBenihatirla.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.chkBenihatirla.ForeColor = System.Drawing.Color.Black;
+            this.chkBenihatirla.Location = new System.Drawing.Point(100, 337);
+            this.chkBenihatirla.Name = "chkBenihatirla";
+            this.chkBenihatirla.Size = new System.Drawing.Size(165, 30);
+            this.chkBenihatirla.TabIndex = 2;
+            this.chkBenihatirla.Text = "Beni hatırla";
+            // 
+            // txtsifre
+            // 
+            this.txtsifre.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+            this.txtsifre.BorderColor = System.Drawing.Color.Black;
+            this.txtsifre.ForeColor = System.Drawing.Color.Black;
+            this.txtsifre.Location = new System.Drawing.Point(100, 278);
+            this.txtsifre.Name = "txtsifre";
+            this.txtsifre.PlaceholderText = "Şifrenizi Giriniz";
+            this.txtsifre.PrefixSvg = "LockOutlined";
+            this.txtsifre.Radius = 8;
+            this.txtsifre.Size = new System.Drawing.Size(350, 48);
+            this.txtsifre.SuffixSvg = "EyeInvisibleOutlined";
+            this.txtsifre.TabIndex = 1;
+            this.txtsifre.UseSystemPasswordChar = true;
+            // 
+            // lblSifre
+            // 
+            this.lblSifre.Font = new System.Drawing.Font("Segoe UI", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Pixel);
+            this.lblSifre.Location = new System.Drawing.Point(100, 244);
+            this.lblSifre.Name = "lblSifre";
+            this.lblSifre.Size = new System.Drawing.Size(350, 30);
+            this.lblSifre.TabIndex = 3;
+            this.lblSifre.Text = "Şifre";
+            // 
+            // txtUser
+            // 
+            this.txtUser.AllowClear = true;
+            this.txtUser.BackColor = System.Drawing.Color.White;
+            this.txtUser.BorderColor = System.Drawing.Color.Black;
+            this.txtUser.ForeColor = System.Drawing.Color.Black;
+            this.txtUser.Location = new System.Drawing.Point(100, 192);
+            this.txtUser.Name = "txtUser";
+            this.txtUser.PlaceholderText = "Kullanıcı adınızı giriniz";
+            this.txtUser.PrefixSvg = "UserOutlined";
+            this.txtUser.Radius = 8;
+            this.txtUser.Size = new System.Drawing.Size(350, 48);
+            this.txtUser.TabIndex = 0;
+            // 
+            // lblUser
+            // 
+            this.lblUser.Font = new System.Drawing.Font("Segoe UI", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Pixel);
+            this.lblUser.Location = new System.Drawing.Point(100, 158);
+            this.lblUser.Name = "lblUser";
+            this.lblUser.Size = new System.Drawing.Size(350, 30);
+            this.lblUser.TabIndex = 2;
+            this.lblUser.Text = "Kullanıcı Adı";
+            // 
+            // lblaciklama
+            // 
+            this.lblaciklama.Location = new System.Drawing.Point(100, 112);
+            this.lblaciklama.Name = "lblaciklama";
+            this.lblaciklama.Size = new System.Drawing.Size(380, 30);
+            this.lblaciklama.TabIndex = 1;
+            this.lblaciklama.Text = "\tDevam etmek için hesabınıza giriş yapın.";
+            // 
             // lblHosgeldiniz
             // 
             this.lblHosgeldiniz.BackColor = System.Drawing.Color.Transparent;
@@ -92,111 +198,6 @@
             this.pageHeader1.Size = new System.Drawing.Size(984, 45);
             this.pageHeader1.TabIndex = 2;
             this.pageHeader1.Text = "Finora | Ön Muhasebe";
-            // 
-            // lblaciklama
-            // 
-            this.lblaciklama.Location = new System.Drawing.Point(100, 112);
-            this.lblaciklama.Name = "lblaciklama";
-            this.lblaciklama.Size = new System.Drawing.Size(380, 30);
-            this.lblaciklama.TabIndex = 1;
-            this.lblaciklama.Text = "\tDevam etmek için hesabınıza giriş yapın.";
-            // 
-            // lblUser
-            // 
-            this.lblUser.Font = new System.Drawing.Font("Segoe UI", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Pixel);
-            this.lblUser.Location = new System.Drawing.Point(100, 158);
-            this.lblUser.Name = "lblUser";
-            this.lblUser.Size = new System.Drawing.Size(350, 30);
-            this.lblUser.TabIndex = 2;
-            this.lblUser.Text = "Kullanıcı Adı";
-            // 
-            // txtUser
-            // 
-            this.txtUser.AllowClear = true;
-            this.txtUser.BackColor = System.Drawing.Color.White;
-            this.txtUser.BorderColor = System.Drawing.Color.Black;
-            this.txtUser.ForeColor = System.Drawing.Color.Black;
-            this.txtUser.Location = new System.Drawing.Point(100, 192);
-            this.txtUser.Name = "txtUser";
-            this.txtUser.PlaceholderText = "Kullanıcı adınızı giriniz";
-            this.txtUser.PrefixSvg = "UserOutlined";
-            this.txtUser.Radius = 8;
-            this.txtUser.Size = new System.Drawing.Size(350, 48);
-            this.txtUser.TabIndex = 0;
-            // 
-            // lblSifre
-            // 
-            this.lblSifre.Font = new System.Drawing.Font("Segoe UI", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Pixel);
-            this.lblSifre.Location = new System.Drawing.Point(100, 244);
-            this.lblSifre.Name = "lblSifre";
-            this.lblSifre.Size = new System.Drawing.Size(350, 30);
-            this.lblSifre.TabIndex = 3;
-            this.lblSifre.Text = "Şifre";
-            // 
-            // txtsifre
-            // 
-            this.txtsifre.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
-            this.txtsifre.BorderColor = System.Drawing.Color.Black;
-            this.txtsifre.ForeColor = System.Drawing.Color.Black;
-            this.txtsifre.Location = new System.Drawing.Point(100, 278);
-            this.txtsifre.Name = "txtsifre";
-            this.txtsifre.PlaceholderText = "Şifrenizi Giriniz";
-            this.txtsifre.PrefixSvg = "LockOutlined";
-            this.txtsifre.Radius = 8;
-            this.txtsifre.Size = new System.Drawing.Size(350, 48);
-            this.txtsifre.SuffixSvg = "EyeInvisibleOutlined";
-            this.txtsifre.TabIndex = 1;
-            this.txtsifre.UseSystemPasswordChar = true;
-            // 
-            // chkBenihatirla
-            // 
-            this.chkBenihatirla.BackColor = System.Drawing.Color.Transparent;
-            this.chkBenihatirla.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.chkBenihatirla.ForeColor = System.Drawing.Color.Black;
-            this.chkBenihatirla.Location = new System.Drawing.Point(100, 337);
-            this.chkBenihatirla.Name = "chkBenihatirla";
-            this.chkBenihatirla.Size = new System.Drawing.Size(165, 30);
-            this.chkBenihatirla.TabIndex = 2;
-            this.chkBenihatirla.Text = "Beni hatırla";
-            // 
-            // btnUnut
-            // 
-            this.btnUnut.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnUnut.ForeColor = System.Drawing.Color.Black;
-            this.btnUnut.Ghost = true;
-            this.btnUnut.Location = new System.Drawing.Point(280, 337);
-            this.btnUnut.Name = "btnUnut";
-            this.btnUnut.Radius = 0;
-            this.btnUnut.Size = new System.Drawing.Size(170, 30);
-            this.btnUnut.TabIndex = 3;
-            this.btnUnut.Text = "Şifremi unuttum";
-            // 
-            // btnGiris
-            // 
-            this.btnGiris.BackActive = System.Drawing.Color.Black;
-            this.btnGiris.BackHover = System.Drawing.Color.Black;
-            this.btnGiris.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnGiris.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold);
-            this.btnGiris.IconSvg = "ArrowRightOutlined";
-            this.btnGiris.Location = new System.Drawing.Point(100, 383);
-            this.btnGiris.Name = "btnGiris";
-            this.btnGiris.Radius = 8;
-            this.btnGiris.Size = new System.Drawing.Size(350, 48);
-            this.btnGiris.TabIndex = 4;
-            this.btnGiris.Text = "Giriş Yap";
-            this.btnGiris.Type = AntdUI.TTypeMini.Primary;
-            // 
-            // lblGuvenlik
-            // 
-            this.lblGuvenlik.BackColor = System.Drawing.Color.Transparent;
-            this.lblGuvenlik.ForeColor = System.Drawing.Color.Black;
-            this.lblGuvenlik.Location = new System.Drawing.Point(100, 445);
-            this.lblGuvenlik.Name = "lblGuvenlik";
-            this.lblGuvenlik.PrefixSvg = "SafetyCertificateOutlined";
-            this.lblGuvenlik.Size = new System.Drawing.Size(350, 35);
-            this.lblGuvenlik.TabIndex = 5;
-            this.lblGuvenlik.Text = "Güvenli oturum açma";
-            this.lblGuvenlik.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // FrmLogin
             // 
