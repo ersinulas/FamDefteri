@@ -1,4 +1,5 @@
 ﻿
+using FamDefteri.Session;
 using System;
 using System.Data;
 using System.Drawing;
@@ -511,6 +512,23 @@ namespace FamDefteri
             return tutar.ToString(
                 "N0",
                 CultureInfo.GetCultureInfo("tr-TR")) + " ₺";
+        }
+
+        private void btnCikis_Click(object sender, EventArgs e)
+        {
+            DialogResult sonuc = MessageBox.Show(
+                "Çıkmak istediğinize emin misiniz?",
+                "Çıkış Onayı",
+                MessageBoxButtons.YesNo,
+                MessageBoxIcon.Question);
+            if (sonuc == DialogResult.Yes)
+            {
+                Oturum.Temizle();
+                this.DialogResult = DialogResult.OK;
+                this.Close();
+                FrmLogin login=new FrmLogin();
+                login.Show();
+            }
         }
     }
 }

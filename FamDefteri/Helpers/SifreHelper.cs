@@ -49,7 +49,11 @@ namespace FamDefteri.Helpers
                         {
                             fark |= hash[i]^yeniHash[i];
                         }
-                        return fark==0;
+                    if (fark == 0)
+                    {
+                        return true;
+                    }
+                    return false;
                     }
                 }
                 catch
