@@ -5,22 +5,88 @@ using System.Data;
 using System.Drawing;
 using System.Globalization;
 using System.Windows.Forms;
+using FamDefteri.Helpers;
+using System.Linq;
 
 namespace FamDefteri
 {
     public partial class FrmAnaSayfa : Form
     {
+        FamDefteriDBEntities db = new FamDefteriDBEntities();
         public FrmAnaSayfa()
         {
             InitializeComponent();
             this.ClientSize = new Size(1440, 900);
         }
+        //menude hangi kullanıcının hangi menü değerlerini göstereceği method
+        private void MenuYetkileriniAyarla()
+        {
+            foreach(AntdUI.MenuItem item in menuAna.Items)
+            {
+                item.Visible = YetkiHelper.YetkisiVar(item.ID);
+            }
+        }
+        // butonların dokunulmamsı için gereken method
+        private void ButonYetkileriniAyarla()
+        {
+            btnYeniSatis.Enabled = YetkiHelper.YetkisiVar("satis");
+            btnYeniAlis.Enabled = YetkiHelper.YetkisiVar("alis");
+            btnCariEkle.Enabled = YetkiHelper.YetkisiVar("cari");
+            btnUrunEkle.Enabled = Oturum.rolAdi == "Yonetici" || Oturum.rolAdi == "Depo Personeli" || Oturum.rolAdi == "Muhasebeci";
+            btnTahsilat.Enabled = YetkiHelper.YetkisiVar("kasa");
+            btnOdeme.Enabled = YetkiHelper.YetkisiVar("kasa");
+
+        }
+        // finansal verileri kimlerin görebileceği method
+        private void FinansalYetkileriAyarla()
+        {
+            bool yetki = YetkiHelper.YetkisiVar("rapor");
+            pnlOzet.Visible = yetki;
+            pnlGrafikler.Visible = yetki;
+            pnlTablolar.Visible= yetki;
+        }
+        //finansal kartların işlevsekliklerini ayarlayan method
+        private void CariBakiyeleriYukle()
+        {
+            decimal toplamAlacak = 0;
+            decimal toplamBorc = 0;
+            var cariIdleri = db.Cariler.Where(x => x.FirmaID == Oturum.firmaID).Select(c => c.CariID);
+            var bakiyeler = db.CariHareketleri.Where(x => cariIdleri.Contains(x.CariID)).GroupBy(x => x.CariID).Select(x => x.Sum(y => y.Borc - y.Alacak)).ToList();
+            foreach (var bakiye in bakiyeler)
+            {
+                if (bakiye > 0)
+                {
+                    toplamBorc += bakiye;
+                }
+                else
+                {
+                    toplamAlacak += Math.Abs(bakiye);
+                }
+            }
+            lblAlacakDeger.Text = TutarYaz(Convert.ToDouble(toplamAlacak));
+            lblBorcDeger.Text = TutarYaz(Convert.ToDouble(toplamBorc));
+        }
 
         private void FrmAnaSayfa_Load(object sender, EventArgs e)
         {
-            KartlariYukle();
-            GrafikleriYukle();
-            TablolariYukle();
+
+            if (YetkiHelper.YetkisiVar("anaSayfa") == false)
+            {
+                this.Close();
+                return;
+            }
+            lblKullaniciAdi.Text = Oturum.Ad + " " + Oturum.Soyad;
+            lblYetki.Text = Oturum.rolAdi;
+            MenuYetkileriniAyarla();
+            ButonYetkileriniAyarla();
+            FinansalYetkileriAyarla();
+            CariBakiyeleriYukle();
+            if(YetkiHelper.YetkisiVar("rapor"))
+            {
+                
+                GrafikleriYukle();
+               
+            }
         }
 
         // ==========================================

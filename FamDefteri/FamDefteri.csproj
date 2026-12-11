@@ -114,6 +114,7 @@
       <DependentUpon>Model1.tt</DependentUpon>
     </Compile>
     <Compile Include="Helpers\SifreHelper.cs" />
+    <Compile Include="Helpers\YetkiHelper.cs" />
     <Compile Include="KasaHareketleri.cs">
       <DependentUpon>Model1.tt</DependentUpon>
     </Compile>
